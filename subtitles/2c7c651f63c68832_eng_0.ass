@@ -1,0 +1,339 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:02.55,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.60,0:00:17.14,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:55.93,0:00:57.97,Default,,0,0,0,,[thunder rolling]
+Dialogue: 0,0:01:01.85,0:01:03.23,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:18.62,0:01:20.66,Default,,0,0,0,,[train chugging]
+Dialogue: 0,0:01:25.46,0:01:26.96,Default,,0,0,0,,It's about time.
+Dialogue: 0,0:01:31.38,0:01:32.88,Default,,0,0,0,,[door buzzes]
+Dialogue: 0,0:01:36.39,0:01:37.89,Default,,0,0,0,,Good morning, Hill.
+Dialogue: 0,0:01:39.10,0:01:41.48,Default,,0,0,0,,Oh. Good morning, uh...
+Dialogue: 0,0:01:41.52,0:01:42.65,Default,,0,0,0,,Fugate.
+Dialogue: 0,0:01:42.69,0:01:44.65,Default,,0,0,0,,Temple Fugate.
+Dialogue: 0,0:01:44.69,0:01:47.69,Default,,0,0,0,,I should think you remember
+Dialogue: 0,0:01:47.73,0:01:49.48,Default,,0,0,0,,We've only been taking
+Dialogue: 0,0:01:49.53,0:01:51.16,Default,,0,0,0,,everyday for...
+Dialogue: 0,0:01:51.19,0:01:53.36,Default,,0,0,0,,...one year, seven months
+Dialogue: 0,0:01:53.41,0:01:54.83,Default,,0,0,0,,and thirteen days.
+Dialogue: 0,0:01:54.87,0:01:57.87,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:01:59.16,0:02:01.25,Default,,0,0,0,,Six minutes behind schedule.
+Dialogue: 0,0:02:04.12,0:02:07.29,Default,,0,0,0,,You seem pretty tightly
+Dialogue: 0,0:02:07.34,0:02:09.55,Default,,0,0,0,,I have an important
+Dialogue: 0,0:02:09.59,0:02:11.22,Default,,0,0,0,,There's been a $20 million
+Dialogue: 0,0:02:11.26,0:02:12.89,Default,,0,0,0,,judgment against my company.
+Dialogue: 0,0:02:12.93,0:02:16.06,Default,,0,0,0,,My attorney has appealed,
+Dialogue: 0,0:02:16.10,0:02:18.31,Default,,0,0,0,,it's the end of everything.
+Dialogue: 0,0:02:18.35,0:02:20.94,Default,,0,0,0,,Temple,
+Dialogue: 0,0:02:20.98,0:02:22.19,Default,,0,0,0,,I'm a lawyer.
+Dialogue: 0,0:02:22.23,0:02:23.82,Default,,0,0,0,,Trust me.
+Dialogue: 0,0:02:23.85,0:02:26.56,Default,,0,0,0,,If that judge sees you
+Dialogue: 0,0:02:26.61,0:02:28.49,Default,,0,0,0,,and haggard as you are now
+Dialogue: 0,0:02:28.52,0:02:30.77,Default,,0,0,0,,he'll think
+Dialogue: 0,0:02:30.82,0:02:32.74,Default,,0,0,0,,Loosen up,
+Dialogue: 0,0:02:32.78,0:02:34.07,Default,,0,0,0,,before you go into court.
+Dialogue: 0,0:02:34.11,0:02:36.78,Default,,0,0,0,,Get out of your routine
+Dialogue: 0,0:02:36.82,0:02:38.36,Default,,0,0,0,,Do you take a coffee break?
+Dialogue: 0,0:02:38.41,0:02:40.00,Default,,0,0,0,,Of course. Everyday.
+Dialogue: 0,0:02:40.04,0:02:42.25,Default,,0,0,0,,At 3:00 on the dot.
+Dialogue: 0,0:02:42.29,0:02:44.33,Default,,0,0,0,,Then take it at 3:15.
+Dialogue: 0,0:02:45.83,0:02:47.83,Default,,0,0,0,,But my schedule!
+Dialogue: 0,0:02:47.88,0:02:51.13,Default,,0,0,0,,Forget your schedule
+Dialogue: 0,0:02:51.17,0:02:54.05,Default,,0,0,0,,'Believe me, it'll make
+Dialogue: 0,0:02:57.64,0:02:59.73,Default,,0,0,0,,[keys clacking]
+Dialogue: 0,0:03:07.52,0:03:09.48,Default,,0,0,0,,I needed those
+Dialogue: 0,0:03:09.52,0:03:11.06,Default,,0,0,0,,I'm sorry, sir, but...
+Dialogue: 0,0:03:11.11,0:03:12.86,Default,,0,0,0,,Thirty-seven pages?
+Dialogue: 0,0:03:12.90,0:03:14.28,Default,,0,0,0,,That would take a copier
+Dialogue: 0,0:03:14.32,0:03:16.61,Default,,0,0,0,,exactly one minute
+Dialogue: 0,0:03:16.66,0:03:19.25,Default,,0,0,0,,One more delay like this
+Dialogue: 0,0:03:19.28,0:03:22.66,Default,,0,0,0,,Your coffee, sir, and those
+Dialogue: 0,0:03:24.04,0:03:27.13,Default,,0,0,0,,{\i1}(Hill){\i0}
+Dialogue: 0,0:03:28.25,0:03:30.63,Default,,0,0,0,,{\i1}And get out of the office. {\i0}
+Dialogue: 0,0:03:30.67,0:03:32.84,Default,,0,0,0,,Put that in a thermos,
+Dialogue: 0,0:03:35.84,0:03:37.88,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:03:57.91,0:03:59.04,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:03:59.91,0:04:01.70,Default,,0,0,0,,Ah!
+Dialogue: 0,0:04:01.74,0:04:03.16,Default,,0,0,0,,[children laughing]
+Dialogue: 0,0:04:03.20,0:04:05.20,Default,,0,0,0,,You little brats!
+Dialogue: 0,0:04:05.25,0:04:06.29,Default,,0,0,0,,[wind howls]
+Dialogue: 0,0:04:06.33,0:04:07.46,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:04:09.67,0:04:11.46,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:04:11.50,0:04:13.59,Default,,0,0,0,,No! No!
+Dialogue: 0,0:04:13.63,0:04:15.72,Default,,0,0,0,,Don't do this to me!
+Dialogue: 0,0:04:17.22,0:04:19.26,Default,,0,0,0,,'My lawyer needs those papers. '
+Dialogue: 0,0:04:27.77,0:04:28.90,Default,,0,0,0,,[barks]
+Dialogue: 0,0:04:28.94,0:04:30.07,Default,,0,0,0,,splash
+Dialogue: 0,0:04:34.69,0:04:36.65,Default,,0,0,0,,Due to his failure to appear
+Dialogue: 0,0:04:36.69,0:04:39.69,Default,,0,0,0,,this court finds your client
+Dialogue: 0,0:04:39.74,0:04:41.28,Default,,0,0,0,,Summary judgment against him
+Dialogue: 0,0:04:41.32,0:04:43.91,Default,,0,0,0,,stands at $20 million.
+Dialogue: 0,0:04:44.95,0:04:48.08,Default,,0,0,0,,No! You can't!
+Dialogue: 0,0:04:48.12,0:04:49.96,Default,,0,0,0,,Then perhaps,
+Dialogue: 0,0:04:50.00,0:04:52.04,Default,,0,0,0,,to be on time for a change.
+Dialogue: 0,0:04:53.59,0:04:55.55,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:04:55.59,0:04:57.68,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:05:03.51,0:05:05.60,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:05:16.94,0:05:18.98,Default,,0,0,0,,[engines revving]
+Dialogue: 0,0:05:23.28,0:05:25.32,Default,,0,0,0,,[ticking]
+Dialogue: 0,0:05:37.67,0:05:39.51,Default,,0,0,0,,Are you quite sure
+Dialogue: 0,0:05:39.55,0:05:41.39,Default,,0,0,0,,for breakfast,
+Dialogue: 0,0:05:41.42,0:05:43.84,Default,,0,0,0,,The meals they serve
+Dialogue: 0,0:05:43.89,0:05:45.68,Default,,0,0,0,,Hmph. Ghastly.
+Dialogue: 0,0:05:45.72,0:05:48.77,Default,,0,0,0,,Alfred, I'm sure Mayor Hill
+Dialogue: 0,0:05:48.81,0:05:50.85,Default,,0,0,0,,He knows you don't kick off
+Dialogue: 0,0:05:50.89,0:05:52.98,Default,,0,0,0,,by poisoning your supporters.
+Dialogue: 0,0:05:56.65,0:05:58.40,Default,,0,0,0,,Really? If he
+Dialogue: 0,0:05:58.44,0:06:00.32,Default,,0,0,0,,to get to the food,
+Dialogue: 0,0:06:00.36,0:06:01.61,Default,,0,0,0,,instead of behind us.
+Dialogue: 0,0:06:01.65,0:06:03.15,Default,,0,0,0,,crash
+Dialogue: 0,0:06:06.45,0:06:08.49,Default,,0,0,0,,[honking]
+Dialogue: 0,0:06:11.08,0:06:13.04,Default,,0,0,0,,I take it taxi drivers
+Dialogue: 0,0:06:13.08,0:06:14.50,Default,,0,0,0,,are no longer required
+Dialogue: 0,0:06:14.54,0:06:16.50,Default,,0,0,0,,to obey traffic signals.
+Dialogue: 0,0:06:16.54,0:06:17.96,Default,,0,0,0,,Climb off it, geezer.
+Dialogue: 0,0:06:18.00,0:06:19.34,Default,,0,0,0,,You had the red.
+Dialogue: 0,0:06:19.38,0:06:21.05,Default,,0,0,0,,(Bruce)
+Dialogue: 0,0:06:21.09,0:06:22.22,Default,,0,0,0,,Look.
+Dialogue: 0,0:06:24.47,0:06:26.64,Default,,0,0,0,,'The traffic signals
+Dialogue: 0,0:06:29.47,0:06:30.93,Default,,0,0,0,,What the devil?
+Dialogue: 0,0:06:30.97,0:06:33.06,Default,,0,0,0,,[incoherent clamoring]
+Dialogue: 0,0:06:38.19,0:06:39.44,Default,,0,0,0,,[bell rings]
+Dialogue: 0,0:06:39.48,0:06:41.57,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:06:45.24,0:06:48.20,Default,,0,0,0,,There's the foul-up.
+Dialogue: 0,0:06:48.24,0:06:51.03,Default,,0,0,0,,'Nothin' works right
+Dialogue: 0,0:06:51.08,0:06:55.04,Default,,0,0,0,,I fear this does not bode well
+Dialogue: 0,0:06:55.08,0:06:57.21,Default,,0,0,0,,No. No, it doesn't.
+Dialogue: 0,0:06:57.25,0:06:59.79,Default,,0,0,0,,And that may be
+Dialogue: 0,0:07:06.34,0:07:08.42,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:07:09.68,0:07:11.77,Default,,0,0,0,,[all gasping]
+Dialogue: 0,0:07:18.98,0:07:20.82,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:07:20.86,0:07:23.28,Default,,0,0,0,,Another piece
+Dialogue: 0,0:07:23.32,0:07:26.20,Default,,0,0,0,,Is this somebody's
+Dialogue: 0,0:07:26.24,0:07:28.33,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:07:43.38,0:07:44.59,Default,,0,0,0,,Hold it!
+Dialogue: 0,0:07:44.63,0:07:46.80,Default,,0,0,0,,Well, well.
+Dialogue: 0,0:07:46.84,0:07:48.09,Default,,0,0,0,,The Batman.
+Dialogue: 0,0:07:48.14,0:07:50.56,Default,,0,0,0,,It's about{\i1} time{\i0} you showed up.
+Dialogue: 0,0:07:50.60,0:07:54.02,Default,,0,0,0,,I suppose you want to know why
+Dialogue: 0,0:07:54.06,0:07:56.65,Default,,0,0,0,,to a standstill, Batman, hm?
+Dialogue: 0,0:07:56.68,0:07:58.31,Default,,0,0,0,,Well, let's just say
+Dialogue: 0,0:07:58.35,0:08:00.64,Default,,0,0,0,,it's because
+Dialogue: 0,0:08:00.69,0:08:03.28,Default,,0,0,0,,with a lot of time
+Dialogue: 0,0:08:03.32,0:08:04.45,Default,,0,0,0,,swoosh
+Dialogue: 0,0:08:05.49,0:08:07.58,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:08:08.24,0:08:10.33,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:08:14.16,0:08:15.79,Default,,0,0,0,,swoosh
+Dialogue: 0,0:08:15.83,0:08:18.37,Default,,0,0,0,,I want some answers, wise guy.
+Dialogue: 0,0:08:19.75,0:08:21.75,Default,,0,0,0,,- Talk!
+Dialogue: 0,0:08:21.79,0:08:24.29,Default,,0,0,0,,I don't know
+Dialogue: 0,0:08:24.34,0:08:27.01,Default,,0,0,0,,Except, perhaps that the 9:15
+Dialogue: 0,0:08:27.05,0:08:29.97,Default,,0,0,0,,is always six minutes early.
+Dialogue: 0,0:08:37.85,0:08:39.89,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:08:46.82,0:08:49.61,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:08:49.65,0:08:51.99,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:08:52.03,0:08:53.61,Default,,0,0,0,,'the entire traffic system'
+Dialogue: 0,0:08:53.66,0:08:56.00,Default,,0,0,0,,he had to have come
+Dialogue: 0,0:08:56.83,0:08:58.21,Default,,0,0,0,,Wait here.
+Dialogue: 0,0:09:00.04,0:09:01.17,Default,,0,0,0,,bang
+Dialogue: 0,0:09:03.75,0:09:04.79,Default,,0,0,0,,My pleasure.
+Dialogue: 0,0:09:04.84,0:09:06.18,Default,,0,0,0,,This is one of the finest
+Dialogue: 0,0:09:06.21,0:09:08.30,Default,,0,0,0,,back alleys in all of Gotham.
+Dialogue: 0,0:09:40.96,0:09:44.84,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:09:44.88,0:09:46.51,Default,,0,0,0,,to trigger a time bomb?
+Dialogue: 0,0:09:46.55,0:09:49.55,Default,,0,0,0,,A saboteur
+Dialogue: 0,0:09:49.59,0:09:51.01,Default,,0,0,0,,Most jewelry stores register
+Dialogue: 0,0:09:51.05,0:09:53.55,Default,,0,0,0,,the serial numbers
+Dialogue: 0,0:09:56.68,0:09:59.18,Default,,0,0,0,,Let's see what the police
+Dialogue: 0,0:10:01.39,0:10:05.35,Default,,0,0,0,,"Temple Fugate. 362 Brayfogle. "
+Dialogue: 0,0:10:05.40,0:10:06.86,Default,,0,0,0,,Let's go, Alfred.
+Dialogue: 0,0:10:11.11,0:10:13.40,Default,,0,0,0,,It appears
+Dialogue: 0,0:10:13.45,0:10:15.54,Default,,0,0,0,,has seen better days.
+Dialogue: 0,0:10:27.29,0:10:28.42,Default,,0,0,0,,thud
+Dialogue: 0,0:10:31.30,0:10:33.34,Default,,0,0,0,,[clocks ticking]
+Dialogue: 0,0:10:42.60,0:10:43.77,Default,,0,0,0,,[timer dings]
+Dialogue: 0,0:10:56.03,0:10:58.07,Default,,0,0,0,,[indistinct radio static]
+Dialogue: 0,0:11:01.83,0:11:04.67,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:11:04.71,0:11:07.34,Default,,0,0,0,,He's got more data on it
+Dialogue: 0,0:11:07.38,0:11:09.34,Default,,0,0,0,,(Alfred)
+Dialogue: 0,0:11:09.38,0:11:12.34,Default,,0,0,0,,Just one city block between
+Dialogue: 0,0:11:12.38,0:11:13.97,Default,,0,0,0,,west of Molldorf.
+Dialogue: 0,0:11:14.01,0:11:17.05,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:11:17.09,0:11:19.26,Default,,0,0,0,,No doubt some malefactors
+Dialogue: 0,0:11:19.30,0:11:20.80,Default,,0,0,0,,blacked out the bank
+Dialogue: 0,0:11:20.85,0:11:23.23,Default,,0,0,0,,to disable the locks
+Dialogue: 0,0:11:23.27,0:11:25.77,Default,,0,0,0,,Yes, the time locks.
+Dialogue: 0,0:11:25.81,0:11:27.35,Default,,0,0,0,,- Fugate.
+Dialogue: 0,0:11:27.40,0:11:29.36,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:11:29.40,0:11:31.49,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:12:02.31,0:12:03.44,Default,,0,0,0,,thud
+Dialogue: 0,0:12:06.52,0:12:09.52,Default,,0,0,0,,(Fugate on tape)
+Dialogue: 0,0:12:09.56,0:12:11.35,Default,,0,0,0,,'But I've got a train to catch. '
+Dialogue: 0,0:12:11.40,0:12:14.40,Default,,0,0,0,,'This box contains
+Dialogue: 0,0:12:14.44,0:12:17.73,Default,,0,0,0,,'I know you've got
+Dialogue: 0,0:12:17.78,0:12:19.45,Default,,0,0,0,,'so I'm putting you out
+Dialogue: 0,0:12:19.49,0:12:23.08,Default,,0,0,0,,'by simply removing
+Dialogue: 0,0:12:26.83,0:12:29.04,Default,,0,0,0,,'The process
+Dialogue: 0,0:12:29.08,0:12:31.54,Default,,0,0,0,,'which is exactly
+Dialogue: 0,0:12:31.59,0:12:33.51,Default,,0,0,0,,'it would take you
+Dialogue: 0,0:12:33.55,0:12:36.89,Default,,0,0,0,,'with that oxyacetylene torch
+Dialogue: 0,0:12:36.92,0:12:39.30,Default,,0,0,0,,'Oh, and I don't recommend
+Dialogue: 0,0:12:39.34,0:12:40.88,Default,,0,0,0,,'the pump's housing. '
+Dialogue: 0,0:12:40.93,0:12:43.93,Default,,0,0,0,,'It's rigged with a
+Dialogue: 0,0:12:43.97,0:12:46.60,Default,,0,0,0,,'Of course, if you want
+Dialogue: 0,0:12:46.64,0:12:48.31,Default,,0,0,0,,'that's fine with me. '
+Dialogue: 0,0:12:48.35,0:12:52.06,Default,,0,0,0,,'Either way, it's time
+Dialogue: 0,0:12:54.90,0:12:56.99,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:13:11.50,0:13:12.63,Default,,0,0,0,,snap
+Dialogue: 0,0:13:22.39,0:13:24.48,Default,,0,0,0,,[band music]
+Dialogue: 0,0:13:29.06,0:13:31.02,Default,,0,0,0,,This magnificent station
+Dialogue: 0,0:13:31.06,0:13:34.98,Default,,0,0,0,,home of the world's first
+Dialogue: 0,0:13:35.02,0:13:38.78,Default,,0,0,0,,'is the fulfillment
+Dialogue: 0,0:13:38.82,0:13:42.91,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:13:42.95,0:13:44.87,Default,,0,0,0,,And so, I declare
+Dialogue: 0,0:13:44.91,0:13:47.00,Default,,0,0,0,,Gotham Central Station
+Dialogue: 0,0:13:47.03,0:13:49.07,Default,,0,0,0,,officially open!
+Dialogue: 0,0:13:49.70,0:13:52.20,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:13:52.25,0:13:54.34,Default,,0,0,0,,[band music]
+Dialogue: 0,0:13:57.75,0:14:00.04,Default,,0,0,0,,Let the first train arrive!
+Dialogue: 0,0:14:03.09,0:14:05.18,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:14:09.27,0:14:11.31,Default,,0,0,0,,[crowd laughing]
+Dialogue: 0,0:14:13.89,0:14:15.98,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:14:17.90,0:14:19.07,Default,,0,0,0,,[bell tolls]
+Dialogue: 0,0:14:24.74,0:14:26.83,Default,,0,0,0,,[breathing heavily]
+Dialogue: 0,0:14:35.75,0:14:37.84,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:14:39.96,0:14:41.80,Default,,0,0,0,,I wanted that train here
+Dialogue: 0,0:14:41.84,0:14:43.97,Default,,0,0,0,,at 2:30 on the dot.
+Dialogue: 0,0:14:44.01,0:14:46.64,Default,,0,0,0,,(Fugate over loudspeaker)
+Dialogue: 0,0:14:46.68,0:14:49.56,Default,,0,0,0,,'a mayor who can't even
+Dialogue: 0,0:14:49.60,0:14:50.98,Default,,0,0,0,,'to arrive on time?'
+Dialogue: 0,0:14:51.02,0:14:52.56,Default,,0,0,0,,[train horn blaring]
+Dialogue: 0,0:14:52.60,0:14:54.69,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:14:57.86,0:14:59.99,Default,,0,0,0,,'Clear the platform, please. '
+Dialogue: 0,0:15:00.02,0:15:03.23,Default,,0,0,0,,'Here comes some more
+Dialogue: 0,0:15:03.28,0:15:04.70,Default,,0,0,0,,[train horn blaring]
+Dialogue: 0,0:15:04.74,0:15:05.91,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:15:05.95,0:15:07.37,Default,,0,0,0,,[train chugging]
+Dialogue: 0,0:15:07.41,0:15:09.50,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:15:24.67,0:15:26.76,Default,,0,0,0,,crash
+Dialogue: 0,0:15:35.02,0:15:36.69,Default,,0,0,0,,[incoherent clamoring]
+Dialogue: 0,0:15:40.77,0:15:43.31,Default,,0,0,0,,Only minor injuries.
+Dialogue: 0,0:15:43.36,0:15:45.40,Default,,0,0,0,,Hill! Where's Hill?
+Dialogue: 0,0:15:47.70,0:15:49.79,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:51.08,0:15:53.17,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:15:57.21,0:15:58.67,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:05.38,0:16:06.72,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:06.76,0:16:08.85,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:16:16.89,0:16:18.02,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:16:29.86,0:16:33.07,Default,,0,0,0,,And in the wake of the subway
+Dialogue: 0,0:16:33.12,0:16:35.25,Default,,0,0,0,,...Mayor Hamilton Hill
+Dialogue: 0,0:16:35.29,0:16:37.84,Default,,0,0,0,,'The police have no leads
+Dialogue: 0,0:16:37.87,0:16:40.58,Default,,0,0,0,,'and they fear he may
+Dialogue: 0,0:16:40.63,0:16:42.72,Default,,0,0,0,,[bell tolling]
+Dialogue: 0,0:16:45.55,0:16:47.64,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:16:51.85,0:16:53.64,Default,,0,0,0,,Comfortable, Hill?
+Dialogue: 0,0:16:53.68,0:16:55.64,Default,,0,0,0,,Well, you won't be for long.
+Dialogue: 0,0:16:55.68,0:16:57.97,Default,,0,0,0,,At 3:15 on the dot
+Dialogue: 0,0:16:58.02,0:16:59.94,Default,,0,0,0,,those hands will come together
+Dialogue: 0,0:16:59.98,0:17:02.73,Default,,0,0,0,,and you'll be crushed
+Dialogue: 0,0:17:02.77,0:17:04.86,Default,,0,0,0,,3:15, Hill.
+Dialogue: 0,0:17:04.90,0:17:06.40,Default,,0,0,0,,Does that time hold
+Dialogue: 0,0:17:06.44,0:17:08.03,Default,,0,0,0,,any meaning for you?
+Dialogue: 0,0:17:08.07,0:17:10.03,Default,,0,0,0,,I don't know
+Dialogue: 0,0:17:10.07,0:17:12.74,Default,,0,0,0,,You told me to take
+Dialogue: 0,0:17:12.78,0:17:14.62,Default,,0,0,0,,at 3:15.
+Dialogue: 0,0:17:14.66,0:17:15.79,Default,,0,0,0,,What?
+Dialogue: 0,0:17:15.83,0:17:17.50,Default,,0,0,0,,You don't remember
+Dialogue: 0,0:17:17.54,0:17:19.38,Default,,0,0,0,,my court date?
+Dialogue: 0,0:17:21.25,0:17:22.88,Default,,0,0,0,,Oh, my Lord!
+Dialogue: 0,0:17:22.92,0:17:24.46,Default,,0,0,0,,The lawsuit!
+Dialogue: 0,0:17:24.50,0:17:26.17,Default,,0,0,0,,Fugate, I swear
+Dialogue: 0,0:17:26.21,0:17:28.00,Default,,0,0,0,,I was only trying to help.
+Dialogue: 0,0:17:28.05,0:17:30.55,Default,,0,0,0,,Don't hand me that.
+Dialogue: 0,0:17:30.59,0:17:32.26,Default,,0,0,0,,The plaintiffs
+Dialogue: 0,0:17:32.30,0:17:35.35,Default,,0,0,0,,by your law firm, Mr. Mayor.
+Dialogue: 0,0:17:35.39,0:17:37.39,Default,,0,0,0,,[thunder rolling]
+Dialogue: 0,0:17:37.43,0:17:40.85,Default,,0,0,0,,But I had nothing to do
+Dialogue: 0,0:17:40.89,0:17:42.14,Default,,0,0,0,,Liar!
+Dialogue: 0,0:17:42.19,0:17:44.15,Default,,0,0,0,,Not that it matters anymore.
+Dialogue: 0,0:17:44.19,0:17:46.44,Default,,0,0,0,,Now that you have
+Dialogue: 0,0:17:46.48,0:17:49.15,Default,,0,0,0,,at 3:15 precisely
+Dialogue: 0,0:17:49.19,0:17:50.94,Default,,0,0,0,,with the Grim Reaper!
+Dialogue: 0,0:17:50.99,0:17:53.08,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:17:55.32,0:17:56.53,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:58.24,0:18:01.04,Default,,0,0,0,,I'm here to
+Dialogue: 0,0:18:01.08,0:18:03.04,Default,,0,0,0,,Don't count on it, Batman.
+Dialogue: 0,0:18:03.08,0:18:04.75,Default,,0,0,0,,When it comes to clocks
+Dialogue: 0,0:18:04.79,0:18:06.12,Default,,0,0,0,,I am king.
+Dialogue: 0,0:18:06.17,0:18:07.67,Default,,0,0,0,,{\i1}En garde!{\i0}
+Dialogue: 0,0:18:07.71,0:18:09.80,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:10.30,0:18:12.05,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:12.09,0:18:13.76,Default,,0,0,0,,Ah!
+Dialogue: 0,0:18:13.80,0:18:14.89,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:16.76,0:18:18.85,Default,,0,0,0,,[thunder crashing]
+Dialogue: 0,0:18:25.86,0:18:27.95,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:34.99,0:18:36.41,Default,,0,0,0,,Give it up, Fugate.
+Dialogue: 0,0:18:36.45,0:18:38.58,Default,,0,0,0,,Hill committed no crime
+Dialogue: 0,0:18:38.62,0:18:40.37,Default,,0,0,0,,He did worse!
+Dialogue: 0,0:18:40.41,0:18:42.66,Default,,0,0,0,,He made me late!
+Dialogue: 0,0:18:44.87,0:18:46.96,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:18:55.93,0:18:57.97,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:19:04.56,0:19:06.65,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:19:07.56,0:19:09.31,Default,,0,0,0,,Ah!
+Dialogue: 0,0:19:09.36,0:19:11.32,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:11.36,0:19:12.49,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:19:13.86,0:19:15.61,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:15.66,0:19:17.75,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:19.45,0:19:21.66,Default,,0,0,0,,I could do this all day, Batman
+Dialogue: 0,0:19:21.70,0:19:23.74,Default,,0,0,0,,but your time is up.
+Dialogue: 0,0:19:25.37,0:19:26.46,Default,,0,0,0,,Ah!
+Dialogue: 0,0:19:29.21,0:19:31.30,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:44.14,0:19:46.02,Default,,0,0,0,,I've studied
+Dialogue: 0,0:19:46.06,0:19:49.73,Default,,0,0,0,,And I know that takes you
+Dialogue: 0,0:19:49.77,0:19:51.44,Default,,0,0,0,,to throw a punch.
+Dialogue: 0,0:19:51.48,0:19:53.07,Default,,0,0,0,,Very clever.
+Dialogue: 0,0:19:53.11,0:19:57.61,Default,,0,0,0,,But it only takes me
+Dialogue: 0,0:19:58.53,0:20:00.62,Default,,0,0,0,,[machinery whirring]
+Dialogue: 0,0:20:04.33,0:20:06.42,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:20:07.92,0:20:09.05,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:20:12.84,0:20:13.92,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:15.05,0:20:16.13,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:16.17,0:20:18.25,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:20:26.31,0:20:28.40,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:20:33.27,0:20:34.36,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:20:35.36,0:20:36.95,Default,,0,0,0,,Fugate!
+Dialogue: 0,0:20:36.99,0:20:38.41,Default,,0,0,0,,You can't escape!
+Dialogue: 0,0:20:38.45,0:20:41.12,Default,,0,0,0,,{\i1}Au contraire, {\i0} Batman.
+Dialogue: 0,0:20:42.99,0:20:45.87,Default,,0,0,0,,You of all people should know...
+Dialogue: 0,0:20:45.91,0:20:47.95,Default,,0,0,0,,...there's always a way out.
+Dialogue: 0,0:20:49.08,0:20:51.17,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:20:54.84,0:20:56.34,Default,,0,0,0,,Fugate!
+Dialogue: 0,0:20:58.01,0:20:59.68,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:59.72,0:21:01.81,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:21:06.77,0:21:07.85,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:21:09.23,0:21:10.77,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:21:10.81,0:21:12.85,Default,,0,0,0,,[Hill screaming]
+Dialogue: 0,0:21:20.78,0:21:22.32,Default,,0,0,0,,[indistinct radio chatter]
+Dialogue: 0,0:21:24.28,0:21:26.07,Default,,0,0,0,,(Commissioner Gordon)
+Dialogue: 0,0:21:26.12,0:21:27.37,Default,,0,0,0,,for a few days.
+Dialogue: 0,0:21:27.41,0:21:29.62,Default,,0,0,0,,But at least the mayor is safe.
+Dialogue: 0,0:21:29.66,0:21:32.04,Default,,0,0,0,,No trace of this Clock King,
+Dialogue: 0,0:21:32.08,0:21:34.58,Default,,0,0,0,,(Commissioner Gordon)
+Dialogue: 0,0:21:34.63,0:21:36.92,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:21:36.96,0:21:38.34,Default,,0,0,0,,Then...
+Dialogue: 0,0:21:38.38,0:21:40.22,Default,,0,0,0,,...you think
+Dialogue: 0,0:21:40.26,0:21:42.05,Default,,0,0,0,,I wouldn't be surprised,
+Dialogue: 0,0:21:42.09,0:21:45.59,Default,,0,0,0,,In fact, I'd say
+Dialogue: 0,0:21:45.64,0:21:47.73,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:21:49.10,0:21:51.06,Default,,0,0,0,,[theme music]
